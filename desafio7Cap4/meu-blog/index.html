@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Meu Blog</h1>
+        <p>Leia, comente e compartilhe ideias!</p>
+    </header>
+
+    <main>
+        <section id="lista-posts">
+            <h2>Últimas publicações</h2>
+            <div id="posts"></div>
+        </section>
+
+        <section id="detalhes" class="escondido">
+            <button onclick="voltar()">← Voltar</button>
+
+            <h2 id="titulo-post"></h2>
+            <p id="conteudo-post"></p>
+
+            <h3>Comentários</h3>
+            <div id="comentarios"></div>
+
+            <h3>Adicionar comentário</h3>
+
+            <form id="form-comentario">
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Seu nome"
+                    required
+                >
+
+                <textarea
+                    id="mensagem"
+                    placeholder="Escreva seu comentário..."
+                    required
+                ></textarea>
+
+                <button type="submit">Enviar comentário</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
